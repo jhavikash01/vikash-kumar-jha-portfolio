@@ -1,0 +1,512 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content="Vikash Kumar Jha — Aspiring Software Engineer, Full Stack Web Developer & Problem Solver. Premium portfolio showcasing projects, skills, and experience." />
+  <meta name="author" content="Vikash Kumar Jha" />
+  <meta property="og:title" content="Vikash Kumar Jha — Software Engineer Portfolio" />
+  <meta property="og:description" content="Full Stack Developer • Problem Solver • CSE @ Chandigarh University" />
+  <meta property="og:type" content="website" />
+  <title>Vikash Kumar Jha — Software Engineer Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+
+  <!-- Loading Screen -->
+  <div class="loader" id="loader">
+    <div class="loader-inner">
+      <div class="loader-ring"></div>
+      <div class="loader-text">Vikash</div>
+    </div>
+  </div>
+
+  <!-- Custom Cursor -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-dot" id="cursorDot"></div>
+
+  <!-- Scroll Progress -->
+  <div class="scroll-progress" id="scrollProgress"></div>
+
+  <!-- Particle Canvas -->
+  <canvas id="particles"></canvas>
+
+  <!-- Navbar -->
+  <nav class="nav" id="nav">
+    <div class="nav-inner">
+      <a href="#home" class="nav-logo"><span class="logo-mark">Vikash 💕</span><span class="logo-dot"></span></a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#experience" class="nav-link">Experience</a></li>
+        <li><a href="#certs" class="nav-link">Certs</a></li>
+        <li><a href="#coding" class="nav-link">Coding</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="icon-btn" id="themeToggle" aria-label="Toggle theme">
+          <svg class="ico-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="12" cy="12" r="4" />
+            <path
+              d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41" />
+          </svg>
+        </button>
+        <button class="icon-btn" id="cmdkBtn" aria-label="Command palette"><kbd>⌘K</kbd></button>
+        <button class="burger" id="burger" aria-label="Menu"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section id="home" class="hero">
+    <div class="gradient-blob blob-1"></div>
+    <div class="gradient-blob blob-2"></div>
+    <div class="gradient-blob blob-3"></div>
+    <div class="hero-grid"></div>
+
+    <div class="container hero-content">
+      <div class="hero-left reveal">
+        <div class="badge"><span class="dot-pulse"></span> Available for opportunities</div>
+        <h1 class="hero-title">
+          Hi, I'm <span class="gradient-text">Vikash Kumar Jha</span>
+        </h1>
+        <h2 class="hero-sub">
+          <span class="type-static">I build </span><span id="typed" class="type-dynamic"></span><span
+            class="caret">|</span>
+        </h2>
+        <p class="hero-desc">
+          Computer Science Engineer at <strong>Chandigarh University</strong>. I craft fast,
+          elegant, and scalable web experiences — turning ideas into pixel-perfect, production-grade products.
+        </p>
+        <div class="hero-cta">
+          <a href="#projects" class="btn btn-primary magnetic"><span>View Projects</span><svg viewBox="0 0 24 24"
+              fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M5 12h14M13 5l7 7-7 7" />
+            </svg></a>
+          <a href="#contact" class="btn btn-ghost magnetic"><span>Download Resume</span><svg viewBox="0 0 24 24"
+              fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M12 3v12m0 0l-4-4m4 4l4-4M5 21h14" />
+            </svg></a>
+        </div>
+        <div class="hero-stats">
+          <div><strong data-count="15">0</strong><span>Projects</span></div>
+          <div><strong data-count="300">0</strong><span>DSA Problems</span></div>
+          <div><strong data-count="3">0</strong><span>Certifications</span></div>
+        </div>
+      </div>
+
+      <div class="hero-right reveal">
+        <div class="profile-card tilt">
+          <div class="profile-glow"></div>
+          <div class="profile-img-wrap">
+            <img src="assets/profile.jpg" alt="Vikash Kumar Jha" loading="eager" />
+          </div>
+          <div class="profile-info">
+            <h3>Vikash Kumar Jha</h3>
+            <p>Full Stack Developer</p>
+            <div class="profile-tags">
+              <span>React</span><span>Node.js</span><span>MongoDB</span>
+            </div>
+          </div>
+          <div class="float-chip chip-1">⚡ Fast</div>
+          <div class="float-chip chip-2">✦ Scalable</div>
+          <div class="float-chip chip-3">◎ Modern</div>
+        </div>
+      </div>
+    </div>
+
+    <a href="#about" class="scroll-hint">scroll<span></span></a>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="section">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">01 — About</span>
+        <h2 class="section-title">A glimpse into <span class="gradient-text">who I am</span></h2>
+      </div>
+      <div class="about-grid">
+        <div class="glass-card about-text reveal">
+          <p>I'm a <strong>Computer Science & Engineering</strong> student at Chandigarh University, passionate about
+            software development, problem solving, and building modern web applications. I love creating scalable,
+            user-friendly digital experiences while continuously refining my craft.</p>
+          <ul class="interest-list">
+            <li>Data Structures & Algorithms</li>
+            <li>Full Stack Web Development</li>
+            <li>Software Engineering</li>
+            <li>Frontend & Backend Engineering</li>
+            <li>Problem Solving</li>
+            <li>Open Source Learning</li>
+          </ul>
+        </div>
+        <div class="timeline reveal">
+          <div class="t-item">
+            <div class="t-dot"></div>
+            <h4>B.E. Computer Science</h4><span>Chandigarh University</span>
+          </div>
+          <div class="t-item">
+            <div class="t-dot"></div>
+            <h4>Web Development Intern</h4><span>SkillDarpan • 2025</span>
+          </div>
+          <div class="t-item">
+            <div class="t-dot"></div>
+            <h4>Open Source & Projects</h4><span>FinTrack Pro, Trello Clone</span>
+          </div>
+          <div class="t-item">
+            <div class="t-dot"></div>
+            <h4>Aspiring Software Engineer</h4><span>Now — building the future</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills" class="section alt">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">02 — Skills</span>
+        <h2 class="section-title">My <span class="gradient-text">technical arsenal</span></h2>
+      </div>
+      <div class="filter-row reveal">
+        <button class="chip active" data-filter="all">All</button>
+        <button class="chip" data-filter="lang">Languages</button>
+        <button class="chip" data-filter="fw">Frameworks</button>
+        <button class="chip" data-filter="tools">Developer Tools</button>
+        <button class="chip" data-filter="lib">Libraries</button>
+        <button class="chip" data-filter="cs">CS Fundamentals</button>
+      </div>
+      <div class="skills-grid">
+        <!-- Languages -->
+        <div class="skill-card reveal" data-cat="lang">
+          <div class="sc-head"><span>C / C++</span><span>92%</span></div>
+          <div class="bar"><i style="--w:92%"></i></div>
+        </div>
+        <div class="skill-card reveal" data-cat="lang">
+          <div class="sc-head"><span>Python/Java</span><span>70%</span></div>
+          <div class="bar"><i style="--w:70%"></i></div>
+        </div>
+        
+        <div class="skill-card reveal" data-cat="lang">
+          <div class="sc-head"><span>SQL (MySQL)</span><span>85%</span></div>
+          <div class="bar"><i style="--w:85%"></i></div>
+        </div>
+        
+        <div class="skill-card reveal" data-cat="lang">
+          <div class="sc-head"><span>HTML/CSS/JS</span><span>80%</span></div>
+          <div class="bar"><i style="--w:80%"></i></div>
+        </div>
+        
+
+        <!-- Frameworks -->
+        <div class="skill-card reveal" data-cat="fw">
+          <div class="sc-head"><span>React</span><span>85%</span></div>
+          <div class="bar"><i style="--w:85%"></i></div>
+        </div>
+        <div class="skill-card reveal" data-cat="fw">
+          <div class="sc-head"><span>Node.js</span><span>82%</span></div>
+          <div class="bar"><i style="--w:82%"></i></div>
+        </div>
+        <div class="skill-card reveal" data-cat="fw">
+          <div class="sc-head"><span>Express.js</span><span>80%</span></div>
+          <div class="bar"><i style="--w:80%"></i></div>
+        </div>
+        
+        <div class="skill-card reveal" data-cat="fw">
+          <div class="sc-head"><span>Bcrypt.js</span><span>75%</span></div>
+          <div class="bar"><i style="--w:75%"></i></div>
+        </div>
+
+        <!-- Developer Tools -->
+        <div class="skill-card reveal" data-cat="tools">
+          <div class="sc-head"><span>Git-Github</span><span>80%</span></div>
+          <div class="bar"><i style="--w:80%"></i></div>
+        </div>
+        
+        <div class="skill-card reveal" data-cat="tools">
+          <div class="sc-head"><span>VS Code</span><span>95%</span></div>
+          <div class="bar"><i style="--w:95%"></i></div>
+        </div>
+        <div class="skill-card reveal" data-cat="tools">
+          <div class="sc-head"><span>MongoDB Compass</span><span>85%</span></div>
+          <div class="bar"><i style="--w:85%"></i></div>
+        </div>
+        
+        <div class="skill-card reveal" data-cat="tools">
+          <div class="sc-head"><span>MS Excel</span><span>85%</span></div>
+          <div class="bar"><i style="--w:85%"></i></div>
+        </div>
+
+        <!-- Libraries -->
+        <div class="skill-card reveal" data-cat="lib">
+          <div class="sc-head"><span>Pandas</span><span>60%</span></div>
+          <div class="bar"><i style="--w:60%"></i></div>
+        </div>
+        <div class="skill-card reveal" data-cat="lib">
+          <div class="sc-head"><span>NumPy</span><span>85%</span></div>
+          <div class="bar"><i style="--w:85%"></i></div>
+        </div>
+        
+        <div class="skill-card reveal" data-cat="lib">
+          <div class="sc-head"><span>OpenCV</span><span>75%</span></div>
+          <div class="bar"><i style="--w:60%"></i></div>
+        </div>
+
+        <!-- CS Fundamentals -->
+        <div class="skill-card reveal" data-cat="cs">
+          <div class="sc-head"><span>DSA</span><span>90%</span></div>
+          <div class="bar"><i style="--w:90%"></i></div>
+        </div>
+        <div class="skill-card reveal" data-cat="cs">
+          <div class="sc-head"><span>OOPs</span><span>90%</span></div>
+          <div class="bar"><i style="--w:90%"></i></div>
+        </div>
+        <div class="skill-card reveal" data-cat="cs">
+          <div class="sc-head"><span>Operating Systems</span><span>82%</span></div>
+          <div class="bar"><i style="--w:75%"></i></div>
+        </div>
+        <div class="skill-card reveal" data-cat="cs">
+          <div class="sc-head"><span>DBMS (Relational)</span><span>85%</span></div>
+          <div class="bar"><i style="--w:80%"></i></div>
+        </div>
+        <div class="skill-card reveal" data-cat="cs">
+          <div class="sc-head"><span>Computer Networks</span><span>80%</span></div>
+          <div class="bar"><i style="--w:80%"></i></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects" class="section">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">03 — Projects</span>
+        <h2 class="section-title">Selected <span class="gradient-text">work & builds</span></h2>
+      </div>
+
+      <article class="featured reveal tilt">
+        <div class="featured-tag">★ Featured</div>
+        <div class="featured-body">
+          <h3>FinTrack Pro</h3>
+          <p>An advanced personal finance dashboard with budget tracking, expense management, and interactive analytics.
+            Designed to give clarity to your money in seconds.</p>
+          <div class="tag-row"><span>HTML5</span><span>CSS3</span><span>Vanilla
+              JS</span><span>Chart.js</span><span>Local Storage</span><span>Responsive Design</span></div>
+          <div class="card-actions">
+            <a href="https://fintrack-pro-dashboard01.netlify.app/" target="_blank" rel="noopener"
+              class="btn btn-primary magnetic"><span>Live Demo</span></a>
+            <a href="https://github.com/jhavikash01/fintrack" target="_blank" rel="noopener"
+              class="btn btn-ghost magnetic"><span>GitHub</span></a>
+          </div>
+        </div>
+        <div class="featured-visual">
+          <img src="assets/fintrack.jpg" alt="FinTrack Pro dashboard preview" loading="lazy" class="featured-img" />
+        </div>
+      </article>
+
+      <div class="projects-grid">
+        <article class="project-card reveal tilt">
+          <div class="pc-icon">🗂️</div>
+          <h3>Trello Clone</h3>
+          <p>Project management app with drag-and-drop boards, lists, and tasks built for team productivity.</p>
+          <div class="tag-row"><span>React</span><span>DnD</span><span>Node.js</span></div>
+          <div class="card-actions">
+            <a href="#" class="btn btn-sm">Live</a>
+            <a href="https://github.com/jhavikash01" target="_blank" rel="noopener"
+              class="btn btn-sm btn-ghost">GitHub</a>
+          </div>
+        </article>
+
+        <article class="project-card reveal tilt">
+          <div class="pc-icon">⚡</div>
+          <h3>Realtime Chat</h3>
+          <p>Socket-powered chat with rooms, typing indicators, and presence — coming soon.</p>
+          <div class="tag-row"><span>Socket.io</span><span>Express</span><span>MongoDB</span></div>
+          <div class="card-actions">
+            <a href="#" class="btn btn-sm">Live</a>
+            <a href="https://github.com/jhavikash01" target="_blank" rel="noopener"
+              class="btn btn-sm btn-ghost">GitHub</a>
+          </div>
+        </article>
+
+        <article class="project-card reveal tilt">
+          <div class="pc-icon">🧠</div>
+          <h3>DSA Visualizer</h3>
+          <p>Interactive visualizations for sorting, graph, and tree algorithms to make CS concepts click.</p>
+          <div class="tag-row"><span>JavaScript</span><span>Canvas</span><span>Algorithms</span></div>
+          <div class="card-actions">
+            <a href="#" class="btn btn-sm">Live</a>
+            <a href="https://github.com/jhavikash01" target="_blank" rel="noopener"
+              class="btn btn-sm btn-ghost">GitHub</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Experience -->
+  <section id="experience" class="section alt">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">04 — Experience</span>
+        <h2 class="section-title">Where I've <span class="gradient-text">grown</span></h2>
+      </div>
+      <div class="exp-timeline">
+        <div class="exp-item reveal">
+          <div class="exp-dot"></div>
+          <div class="glass-card">
+            <div class="exp-head">
+              <h3>Web Development Intern</h3>
+              <span class="exp-when">May 2025 – July 2025</span>
+            </div>
+            <p class="exp-org">SkillDarpan • Diptech Technologies Pvt. Ltd.</p>
+            <ul>
+              <li>Worked on real-world Web Development concepts and best practices.</li>
+              <li>Built responsive, accessible interfaces from design to deployment.</li>
+              <li>Strengthened problem-solving and code-quality habits.</li>
+              <li>Contributed to practical development tasks in a team setting.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Certifications -->
+  <section id="certs" class="section">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">05 — Certifications</span>
+        <h2 class="section-title">Credentials & <span class="gradient-text">achievements</span></h2>
+      </div>
+      <div class="cert-timeline">
+        <details class="cert-card reveal" open>
+          <summary><span class="cert-ic">🏅</span><span>CyberPeace First Responders & Myth Busters</span><span
+              class="cert-toggle">+</span></summary>
+          <p>Recognized for completing the CyberPeace program — covering digital safety, misinformation response, and
+            incident handling fundamentals.</p>
+        </details>
+        <details class="cert-card reveal">
+          <summary><span class="cert-ic">🎓</span><span>NPTEL Certifications</span><span class="cert-toggle">+</span>
+          </summary>
+          <p>Ongoing NPTEL coursework across computer science topics. Cards update dynamically as new certifications are
+            earned.</p>
+        </details>
+        <details class="cert-card reveal">
+          <summary><span class="cert-ic">✦</span><span>More coming soon</span><span class="cert-toggle">+</span>
+          </summary>
+          <p>Continuously learning — new credentials will be added here.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- Coding Profiles -->
+  <section id="coding" class="section alt">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">06 — Coding</span>
+        <h2 class="section-title">My <span class="gradient-text">coding presence</span></h2>
+      </div>
+      <div class="code-grid">
+        <a href="https://github.com/jhavikash01" target="_blank" rel="noopener" class="code-card reveal tilt">
+          <div class="cc-top"><span class="cc-name">GitHub</span><span class="cc-arrow">↗</span></div>
+          <strong data-count="40">0</strong><span>Repositories</span>
+          <div class="bar"><i style="--w:75%"></i></div>
+        </a>
+        <a href="https://leetcode.com/u/jhavikash_01/" target="_blank" rel="noopener" class="code-card reveal tilt">
+          <div class="cc-top"><span class="cc-name">LeetCode</span><span class="cc-arrow">↗</span></div>
+          <strong data-count="250">0</strong><span>Problems Solved</span>
+          <div class="bar"><i style="--w:70%"></i></div>
+        </a>
+        <a href="https://www.geeksforgeeks.org/profile/vikashkumalgei" target="_blank" rel="noopener"
+          class="code-card reveal tilt">
+          <div class="cc-top"><span class="cc-name">GeeksforGeeks</span><span class="cc-arrow">↗</span></div>
+          <strong data-count="120">0</strong><span>Articles & Problems</span>
+          <div class="bar"><i style="--w:65%"></i></div>
+        </a>
+        <a href="#" class="code-card reveal tilt">
+          <div class="cc-top"><span class="cc-name">CodeChef</span><span class="cc-arrow">↗</span></div>
+          <strong data-count="1500">0</strong><span>Rating</span>
+          <div class="bar"><i style="--w:60%"></i></div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="section">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">07 — Contact</span>
+        <h2 class="section-title">Let's build <span class="gradient-text">something great</span></h2>
+      </div>
+      <div class="contact-grid">
+        <form class="glass-card contact-form reveal" action="https://formsubmit.co/vikashkumarjha9199@gmail.com"
+          method="POST">
+          <input type="hidden" name="_subject" value="New Portfolio Message">
+          <input type="hidden" name="_captcha" value="false">
+          <input type="hidden" name="_template" value="table" <label>Name<input required type="text" name="name"
+            placeholder="Your name" /></label>
+          <label>Email<input required type="email" name="email" placeholder="you@email.com" /></label>
+          <label>Message<textarea required name="message" rows="5"
+              placeholder="Tell me about your project…"></textarea></label>
+          <button class="btn btn-primary magnetic" type="submit"><span>Send Message</span></button>
+          <div class="form-success" id="formSuccess">✓ Message sent. I'll get back to you soon.</div>
+        </form>
+        <div class="contact-side reveal">
+          <div class="glass-card copy-card" data-copy="vikashkumarjha9199@gmail.com">
+            <span class="cs-label">Email</span>
+            <strong>vikashkumarjha9199@gmail.com</strong>
+            <span class="copy-hint">Click to copy</span>
+          </div>
+          <div class="social-row">
+            <a href="https://github.com/jhavikash01" target="_blank" rel="noopener" class="social magnetic">GitHub</a>
+            <a href="https://leetcode.com/u/jhavikash_01/" target="_blank" rel="noopener"
+              class="social magnetic">LeetCode</a>
+            <a href="https://www.geeksforgeeks.org/profile/vikashkumalgei" target="_blank" rel="noopener"
+              class="social magnetic">GFG</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>© <span id="year"></span> Vikash Kumar Jha. Crafted with care.</span>
+      <span class="foot-links">
+        <a href="#home">Top</a>
+        <a href="https://github.com/jhavikash01" target="_blank" rel="noopener">GitHub</a>
+      </span>
+    </div>
+  </footer>
+
+  <button class="to-top" id="toTop" aria-label="Back to top">↑</button>
+
+  <!-- Command Palette -->
+  <div class="cmdk" id="cmdk">
+    <div class="cmdk-box">
+      <input id="cmdkInput" type="text" placeholder="Type a command… (try 'projects', 'github', 'theme')" />
+      <ul id="cmdkList"></ul>
+      <div class="cmdk-foot">esc to close · ↑↓ navigate · ↵ select</div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast">Copied!</div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
