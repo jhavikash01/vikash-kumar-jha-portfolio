@@ -1,63 +1,218 @@
-# Vikash Kumar Jha — Premium Portfolio
+# 🚀 Vikash Kumar Jha — Premium Developer Portfolio
 
-A modern, recruiter-ready personal portfolio built with pure **HTML, CSS, and Vanilla JavaScript**. No frameworks. No build step.
+A modern, highly interactive, and recruiter-focused personal portfolio website built using **HTML5, CSS3, and Vanilla JavaScript**.
 
-## ✨ Features
-- Animated gradient hero with particle network + typing animation
-- Glassmorphism sticky navbar with active section indicator
-- Custom animated cursor, magnetic buttons, 3D tilt cards
-- Scroll-triggered reveal animations and animated counters
-- Skills section with category filtering and animated progress bars
-- Featured project spotlight + project cards (FinTrack Pro, Trello Clone, +more)
-- Experience & Certifications timelines
-- Coding profiles cards (GitHub, LeetCode, GeeksforGeeks, CodeChef)
-- Contact form, copy-to-clipboard email, success animation
-- Dark / Light theme toggle (persisted)
-- Command palette (Ctrl/⌘ + K)
-- Back-to-top, scroll progress bar, loading screen
-- Fully responsive (320px → 4K)
+Designed with a premium SaaS-inspired interface, smooth animations, glassmorphism effects, and a mobile-first responsive architecture to showcase projects, skills, certifications, coding profiles, and professional experience.
 
-## 📁 Structure
-```
+---
+
+## 🌟 Live Demo
+
+🔗 Portfolio Website: https://vikash-kumar-jha-portfolio.netlify.app/
+
+## ✨ Highlights
+
+### 🎨 Modern UI/UX
+
+* Premium SaaS-inspired design
+* Glassmorphism interface
+* Animated gradient backgrounds
+* Interactive micro-animations
+* Dark / Light mode support
+* Mobile-first responsive layout
+
+### ⚡ Performance Optimized
+
+* Pure HTML, CSS, and JavaScript
+* No frameworks or libraries
+* Lightweight architecture
+* Fast loading experience
+* Smooth GPU-accelerated animations
+* Optimized for desktop, tablet, and mobile
+
+### 🧠 Interactive Features
+
+* Typing animation
+* Particle background effects
+* Custom animated cursor
+* Magnetic buttons
+* 3D hover interactions
+* Scroll reveal animations
+* Animated statistics counters
+* Command Palette (Ctrl + K)
+* Scroll progress indicator
+* Back-to-top button
+
+### 💼 Professional Sections
+
+* Hero Section
+* About Me
+* Technical Skills
+* Featured Projects
+* Internship Experience
+* Certifications
+* Coding Profiles
+* Contact Form
+
+---
+
+## 🛠️ Tech Stack
+
+### Frontend
+
+* HTML5
+* CSS3
+* JavaScript (ES6+)
+
+### Styling
+
+* Glassmorphism
+* CSS Animations
+* Flexbox
+* CSS Grid
+* Responsive Design
+
+### Tools
+
+* Git
+* GitHub
+* VS Code
+
+---
+
+## 📂 Project Structure
+
+```bash
 portfolio/
+│
 ├── index.html
 ├── styles.css
 ├── script.js
 ├── README.md
+│
 └── assets/
     └── profile.jpg
 ```
 
-## 🚀 Run in VS Code (Step by Step)
+---
 
-1. **Extract the ZIP** anywhere on your computer.
-2. **Open the folder** in VS Code: `File → Open Folder → portfolio`.
-3. **Install the "Live Server" extension** (by Ritwick Dey) from the Extensions tab (Ctrl+Shift+X).
-4. **Right-click `index.html` → "Open with Live Server"**.
-   Your browser opens at `http://127.0.0.1:5500` with hot reload.
+## 🚀 Getting Started
 
-### Alternative: open directly
-Just double-click `index.html` — it will open in your default browser. (Live Server is recommended for the best experience.)
+### Clone Repository
 
-### Alternative: any local server
 ```bash
-# Python
-python -m http.server 8000
-# Node
-npx serve .
+git clone https://github.com/jhavikash01/vikash-kumar-jha-portfolio.git
 ```
-Then open `http://localhost:8000`.
 
-## 🎨 Customize
-- **Replace photo:** swap `assets/profile.jpg` with your own image (square works best).
-- **Update content:** edit text directly in `index.html`.
-- **Tweak colors:** edit CSS variables at the top of `styles.css`.
-- **Add projects:** copy a `.project-card` block and update the contents.
+### Open Project
 
-## 🔗 Links
-- GitHub: https://github.com/jhavikash01
-- LeetCode: https://leetcode.com/u/jhavikash_01/
-- GeeksforGeeks: https://www.geeksforgeeks.org/profile/vikashkumalgei
+```bash
+cd vikash-kumar-jha-portfolio
+```
+
+### Run Using Live Server
+
+1. Open project in VS Code
+2. Install Live Server Extension
+3. Right Click → Open With Live Server
 
 ---
-© Vikash Kumar Jha — crafted with care.
+
+## 💻 Featured Projects
+
+### 📊 FinTrack Pro
+
+Advanced Personal Finance Dashboard featuring:
+
+* Expense Tracking
+* Budget Management
+* Savings Goals
+* Financial Analytics
+* Interactive Charts
+* CSV Export
+* Dark Mode
+
+### 📋 Trello Clone
+
+Task management application inspired by Trello featuring:
+
+* Drag & Drop Boards
+* Task Management
+* Modern UI
+* Responsive Design
+
+---
+
+## 🎓 Experience
+
+### Web Development Intern
+
+**SkillDarpan (Diptech Technologies Pvt. Ltd.)**
+
+* Completed 6-week offline internship
+* Worked on frontend web development
+* Built responsive web interfaces
+* Enhanced problem-solving and debugging skills
+* Gained practical industry exposure
+
+---
+
+## 🏆 Certifications
+
+* CyberPeace First Responders and Myth Busters
+* NPTEL Certifications
+* Web Development Training Certifications
+
+---
+
+## 👨‍💻 Coding Profiles
+
+### GitHub
+
+https://github.com/jhavikash01
+
+### LeetCode
+
+https://leetcode.com/u/jhavikash_01/
+
+### GeeksforGeeks
+
+https://www.geeksforgeeks.org/profile/vikashkumalgei
+
+### CodeChef
+
+Add your CodeChef profile URL
+
+---
+
+## 📱 Responsive Design
+
+Tested Across:
+
+* 320px Mobile
+* 375px Mobile
+* 425px Mobile
+* 768px Tablet
+* 1024px Laptop
+* 1440px Desktop
+* Ultra-wide Displays
+
+---
+
+## 📬 Contact
+
+**Vikash Kumar Jha**
+
+📧 [vikashkumarjha9199@gmail.com](mailto:vikashkumarjha9199@gmail.com)
+
+💼 Software Developer | Problem Solver | CSE Undergraduate
+
+---
+
+## ⭐ Support
+
+If you like this project, consider giving it a ⭐ on GitHub.
+
+---
+
+© 2026 Vikash Kumar Jha. All Rights Reserved.
