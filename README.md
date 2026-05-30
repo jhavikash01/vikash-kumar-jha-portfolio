@@ -1,4 +1,4 @@
-# 🚀 Vikash Kumar Jha — Premium Developer Portfolio
+# 🚀 Vikash Kumar Jha — A Developer Portfolio
 
 A modern, highly interactive, and recruiter-focused personal portfolio website built using **HTML5, CSS3, and Vanilla JavaScript**.
 
